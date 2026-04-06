@@ -20,10 +20,6 @@ This project is a deep learning-based sentiment analysis system that classifies 
 
 Model training and API were executed using Google Colab due to local TensorFlow compatibility issues.
 
-## 📸 Screenshots
-
-(Add your screenshots here)
-
 ## 📂 Project Structure
 
 * src/api → API code
